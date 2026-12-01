@@ -1,5 +1,3 @@
-
---- Translate a locale key for this resource
 local function t(key, ...)
     return locale(key, ...)
 end
@@ -7,8 +5,6 @@ end
 local players = {}
 local BONUS_DAY = 25
 
---- Get the current advent day, honoring forced day and month
----@return integer? day Day of month, or nil outside the configured month
 local function currentDay()
     if Config.ForceDay then
         return Config.ForceDay
@@ -23,16 +19,11 @@ local function currentDay()
     return date.day
 end
 
---- Seconds left until the next server midnight
 local function secondsToMidnight()
     local now = os.date('*t')
     return (23 - now.hour) * 3600 + (59 - now.min) * 60 + (60 - now.sec)
 end
 
---- Print a log line to the console and optionally send it to the Discord webhook
----@param source number Player server id
----@param message string Log message
----@param webhook? boolean true = also send to Config.Webhook
 local function log(source, message, webhook)
     if Config.Logs then
         print('[npk-adventcalendar] ' .. message)
@@ -43,9 +34,6 @@ local function log(source, message, webhook)
     end
 end
 
---- Load player's calendar data for this year, cached per source
----@param source number Player server id
----@return table? data Calendar data, or nil without identifier
 local function load(source)
     local year = os.date('*t').year
     local cached = players[source]
@@ -81,8 +69,6 @@ local function load(source)
     return data
 end
 
---- Upsert player's claimed days and task progress to the database
----@param data table Player calendar data
 local function save(data)
     local claimed = {}
 
@@ -99,12 +85,10 @@ local function save(data)
     )
 end
 
---- Get task progress for a day, zero if stored for another day
 local function progressOf(data, day)
     return data.progressDay == day and data.progress or 0
 end
 
---- Check whether the player can carry all gift items
 local function canCarry(source, gift)
     for name, count in pairs(gift.items or {}) do
         if not Bridge.Inventory.canCarryItem(source, name, count) then
@@ -115,7 +99,6 @@ local function canCarry(source, gift)
     return true
 end
 
---- Give the gift's items and money to the player
 local function giveReward(source, gift, reason)
     for name, count in pairs(gift.items or {}) do
         Bridge.Inventory.addItem(source, name, count)
@@ -126,12 +109,10 @@ local function giveReward(source, gift, reason)
     end
 end
 
---- Bonus config when enabled
 local function bonusConfig()
     return Config.Bonus and Config.Bonus.enabled and Config.Bonus or nil
 end
 
---- Add progress to today's task, save it and notify the player
 local function updateTask(source, day, amount)
     source, day, amount = tonumber(source), tonumber(day), tonumber(amount) or 1
 

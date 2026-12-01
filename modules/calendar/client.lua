@@ -3,8 +3,7 @@ local UI_KEYS = {
     'missed', 'catchUp', 'claim', 'nextGift', 'bonus', 'bonusHint',
 }
 
---- Build the translated UI text table for the NUI
----@return table texts Translated strings keyed by UI key
+
 local function uiTexts()
     local texts = {}
     for _, key in ipairs(UI_KEYS) do
@@ -15,13 +14,13 @@ end
 
 local opened = false
 
---- Close the calendar and release NUI focus
+
 local function close()
     opened = false
     SetNuiFocus(false, false)
 end
 
---- Fetch calendar data from server and open the NUI
+
 local function open()
     if opened then
         return
