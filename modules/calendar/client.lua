@@ -3,7 +3,6 @@ local UI_KEYS = {
     'missed', 'catchUp', 'claim', 'nextGift', 'bonus', 'bonusHint',
 }
 
-
 local function uiTexts()
     local texts = {}
     for _, key in ipairs(UI_KEYS) do
@@ -14,12 +13,10 @@ end
 
 local opened = false
 
-
 local function close()
     opened = false
     SetNuiFocus(false, false)
 end
-
 
 local function open()
     if opened then

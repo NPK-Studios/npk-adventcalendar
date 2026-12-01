@@ -157,6 +157,15 @@ end
 
 exports('UpdateTask', updateTask)
 
+AddEventHandler('ox_inventory:usedItem', function(playerId, name)
+    local day = currentDay()
+    local gift = day and Config.Gifts[day]
+
+    if gift and gift.task.item == name then
+        updateTask(playerId, day, 1)
+    end
+end)
+
 Bridge.Callback.register('npk-adventcalendar:get', function(source)
     local day = currentDay()
 

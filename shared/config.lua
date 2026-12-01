@@ -1,6 +1,6 @@
 Config = Config or {}
 
-Config.Language = Bridge?.Config?.Language or 'en'
+Config.Language = 'pl'
 
 Config.Command = {
     enabled = true,
