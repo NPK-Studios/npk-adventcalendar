@@ -1,0 +1,40 @@
+{
+    "ui": {
+        "advent": "ADVENT",
+        "calendar": "CALENDAR",
+        "day": "Day",
+        "dayUppercase": "DAY",
+        "today": "today",
+        "claimed": "CLAIMED",
+        "clickGift": "Click the gift to claim it",
+        "back": "Back",
+        "missed": "MISSED GIFT",
+        "catchUp": "Catch up for",
+        "claim": "Claim",
+        "nextGift": "next in",
+        "bonus": "Grand gift",
+        "bonusHint": "Claim all 24 gifts"
+    },
+    "notify": {
+        "inactive": "The advent calendar is only available in December",
+        "gift_missing": "There is no gift on this day",
+        "wrong_day": "You can't claim the gift for this day",
+        "not_enough": "You haven't completed enough tasks to claim the gift",
+        "already_claimed": "This gift has already been claimed",
+        "claimed": "Claimed the gift for day %s",
+        "no_space": "You don't have space in your inventory for the gift",
+        "not_enough_money": "You don't have enough money to catch up on this day",
+        "bonus_locked": "Claim all 24 gifts first",
+        "bonus_claimed": "Grand gift claimed!"
+    },
+    "reward_reason": "Advent calendar - day %s",
+    "log_title": "Advent calendar",
+    "log_claimed": "%s (%s) claimed the gift for day %s",
+    "log_progress": "%s (%s) - day %s task: %s/%s",
+    "bonus_reason": "Advent calendar - grand gift",
+    "log_catchup": "%s (%s) caught up on the gift for day %s",
+    "log_bonus": "%s (%s) claimed the grand gift",
+    "tasks": {
+        "eat_burgers": "Eat 10 burgers"
+    }
+}

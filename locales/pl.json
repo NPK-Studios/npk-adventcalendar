@@ -1,0 +1,40 @@
+{
+    "ui": {
+        "advent": "ADWENTOWY",
+        "calendar": "KALENDARZ",
+        "day": "Dzień",
+        "dayUppercase": "DZIEŃ",
+        "today": "dziś",
+        "claimed": "ODEBRANO",
+        "clickGift": "Kliknij prezent, aby go odebrać",
+        "back": "Wróć",
+        "missed": "ZALEGŁY PREZENT",
+        "catchUp": "Nadrób za",
+        "claim": "Odbierz",
+        "nextGift": "następny za",
+        "bonus": "Prezent główny",
+        "bonusHint": "Odbierz wszystkie 24 prezenty"
+    },
+    "notify": {
+        "inactive": "Kalendarz adwentowy jest dostępny tylko w grudniu",
+        "gift_missing": "W tym dniu nie ma prezentu",
+        "wrong_day": "Nie możesz odebrać prezentu za ten dzień",
+        "not_enough": "Nie masz wystarczająco wykonanych zadań, aby odebrać prezent",
+        "already_claimed": "Ten prezent jest już odebrany",
+        "claimed": "Odebrano prezent za dzień %s",
+        "no_space": "Nie masz miejsca w ekwipunku na prezent",
+        "not_enough_money": "Nie masz wystarczająco pieniędzy, aby nadrobić ten dzień",
+        "bonus_locked": "Odbierz najpierw wszystkie 24 prezenty",
+        "bonus_claimed": "Odebrano prezent główny!"
+    },
+    "reward_reason": "Kalendarz adwentowy - dzień %s",
+    "log_title": "Kalendarz adwentowy",
+    "log_claimed": "%s (%s) odebrał prezent za dzień %s",
+    "log_progress": "%s (%s) - zadanie dnia %s: %s/%s",
+    "bonus_reason": "Kalendarz adwentowy - prezent główny",
+    "log_catchup": "%s (%s) nadrobił prezent za dzień %s",
+    "log_bonus": "%s (%s) odebrał prezent główny",
+    "tasks": {
+        "eat_burgers": "Zjedz 10 burgerów"
+    }
+}

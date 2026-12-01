@@ -1,0 +1,40 @@
+{
+    "ui": {
+        "advent": "ADVENTS",
+        "calendar": "KALENDER",
+        "day": "Tag",
+        "dayUppercase": "TAG",
+        "today": "heute",
+        "claimed": "ABGEHOLT",
+        "clickGift": "Klicke auf das Geschenk, um es abzuholen",
+        "back": "Zurück",
+        "missed": "VERPASSTES GESCHENK",
+        "catchUp": "Nachholen für",
+        "claim": "Abholen",
+        "nextGift": "nächstes in",
+        "bonus": "Hauptgeschenk",
+        "bonusHint": "Hole alle 24 Geschenke ab"
+    },
+    "notify": {
+        "inactive": "Der Adventskalender ist nur im Dezember verfügbar",
+        "gift_missing": "An diesem Tag gibt es kein Geschenk",
+        "wrong_day": "Du kannst das Geschenk für diesen Tag nicht abholen",
+        "not_enough": "Du hast nicht genug Aufgaben erledigt, um das Geschenk abzuholen",
+        "already_claimed": "Dieses Geschenk wurde bereits abgeholt",
+        "claimed": "Geschenk für Tag %s abgeholt",
+        "no_space": "Du hast keinen Platz im Inventar für das Geschenk",
+        "not_enough_money": "Du hast nicht genug Geld, um diesen Tag nachzuholen",
+        "bonus_locked": "Hole zuerst alle 24 Geschenke ab",
+        "bonus_claimed": "Hauptgeschenk abgeholt!"
+    },
+    "reward_reason": "Adventskalender - Tag %s",
+    "log_title": "Adventskalender",
+    "log_claimed": "%s (%s) hat das Geschenk für Tag %s abgeholt",
+    "log_progress": "%s (%s) - Aufgabe für Tag %s: %s/%s",
+    "bonus_reason": "Adventskalender - Hauptgeschenk",
+    "log_catchup": "%s (%s) hat das Geschenk für Tag %s nachgeholt",
+    "log_bonus": "%s (%s) hat das Hauptgeschenk abgeholt",
+    "tasks": {
+        "eat_burgers": "Iss 10 Burger"
+    }
+}
