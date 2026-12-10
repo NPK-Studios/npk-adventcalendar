@@ -9,10 +9,10 @@ Config.Command = {
 
 Config.Month = 12
 
-Config.ForceDay = 1
+Config.ForceDay = false
 
 Config.CatchUp = {
-    enabled = true,
+    enabled = false,
     account = 'bank',
     price   = 5000,
 }

@@ -1,0 +1,40 @@
+{
+    "ui": {
+        "advent": "CALENDARIO",
+        "calendar": "DE ADVIENTO",
+        "day": "Día",
+        "dayUppercase": "DÍA",
+        "today": "hoy",
+        "claimed": "RECLAMADO",
+        "clickGift": "Haz clic en el regalo para reclamarlo",
+        "back": "Volver",
+        "missed": "REGALO PERDIDO",
+        "catchUp": "Recuperar por",
+        "claim": "Reclamar",
+        "nextGift": "siguiente en",
+        "bonus": "Gran regalo",
+        "bonusHint": "Reclama los 24 regalos"
+    },
+    "notify": {
+        "inactive": "El calendario de Adviento solo está disponible en diciembre",
+        "gift_missing": "No hay regalo en este día",
+        "wrong_day": "No puedes reclamar el regalo de este día",
+        "not_enough": "No has completado suficientes tareas para reclamar el regalo",
+        "already_claimed": "Este regalo ya ha sido reclamado",
+        "claimed": "Has reclamado el regalo del día %s",
+        "no_space": "No tienes espacio en el inventario para el regalo",
+        "not_enough_money": "No tienes suficiente dinero para recuperar este día",
+        "bonus_locked": "Primero reclama los 24 regalos",
+        "bonus_claimed": "¡Gran regalo reclamado!"
+    },
+    "reward_reason": "Calendario de Adviento - día %s",
+    "log_title": "Calendario de Adviento",
+    "log_claimed": "%s (%s) reclamó el regalo del día %s",
+    "log_progress": "%s (%s) - tarea del día %s: %s/%s",
+    "bonus_reason": "Calendario de Adviento - gran regalo",
+    "log_catchup": "%s (%s) recuperó el regalo del día %s",
+    "log_bonus": "%s (%s) reclamó el gran regalo",
+    "tasks": {
+        "eat_burgers": "Come 10 hamburguesas"
+    }
+}

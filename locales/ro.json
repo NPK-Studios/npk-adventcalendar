@@ -1,0 +1,40 @@
+{
+    "ui": {
+        "advent": "CALENDAR",
+        "calendar": "DE ADVENT",
+        "day": "Ziua",
+        "dayUppercase": "ZIUA",
+        "today": "azi",
+        "claimed": "REVENDICAT",
+        "clickGift": "Apasă pe cadou pentru a-l revendica",
+        "back": "Înapoi",
+        "missed": "CADOU RATAT",
+        "catchUp": "Recuperează cu",
+        "claim": "Revendică",
+        "nextGift": "următorul în",
+        "bonus": "Marele cadou",
+        "bonusHint": "Revendică toate cele 24 de cadouri"
+    },
+    "notify": {
+        "inactive": "Calendarul de Advent este disponibil doar în decembrie",
+        "gift_missing": "Nu există cadou în această zi",
+        "wrong_day": "Nu poți revendica cadoul pentru această zi",
+        "not_enough": "Nu ai finalizat suficiente sarcini pentru a revendica cadoul",
+        "already_claimed": "Acest cadou a fost deja revendicat",
+        "claimed": "Ai revendicat cadoul pentru ziua %s",
+        "no_space": "Nu ai loc în inventar pentru cadou",
+        "not_enough_money": "Nu ai destui bani pentru a recupera această zi",
+        "bonus_locked": "Revendică mai întâi toate cele 24 de cadouri",
+        "bonus_claimed": "Marele cadou a fost revendicat!"
+    },
+    "reward_reason": "Calendar de Advent - ziua %s",
+    "log_title": "Calendar de Advent",
+    "log_claimed": "%s (%s) a revendicat cadoul pentru ziua %s",
+    "log_progress": "%s (%s) - sarcina zilei %s: %s/%s",
+    "bonus_reason": "Calendar de Advent - marele cadou",
+    "log_catchup": "%s (%s) a recuperat cadoul pentru ziua %s",
+    "log_bonus": "%s (%s) a revendicat marele cadou",
+    "tasks": {
+        "eat_burgers": "Mănâncă 10 burgeri"
+    }
+}

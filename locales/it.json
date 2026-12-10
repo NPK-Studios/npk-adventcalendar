@@ -1,0 +1,40 @@
+{
+    "ui": {
+        "advent": "CALENDARIO",
+        "calendar": "DELL'AVVENTO",
+        "day": "Giorno",
+        "dayUppercase": "GIORNO",
+        "today": "oggi",
+        "claimed": "RITIRATO",
+        "clickGift": "Clicca sul regalo per ritirarlo",
+        "back": "Indietro",
+        "missed": "REGALO PERSO",
+        "catchUp": "Recupera per",
+        "claim": "Ritira",
+        "nextGift": "prossimo tra",
+        "bonus": "Regalo principale",
+        "bonusHint": "Ritira tutti i 24 regali"
+    },
+    "notify": {
+        "inactive": "Il calendario dell'Avvento è disponibile solo a dicembre",
+        "gift_missing": "Non c'è nessun regalo in questo giorno",
+        "wrong_day": "Non puoi ritirare il regalo di questo giorno",
+        "not_enough": "Non hai completato abbastanza compiti per ritirare il regalo",
+        "already_claimed": "Questo regalo è già stato ritirato",
+        "claimed": "Hai ritirato il regalo del giorno %s",
+        "no_space": "Non hai spazio nell'inventario per il regalo",
+        "not_enough_money": "Non hai abbastanza soldi per recuperare questo giorno",
+        "bonus_locked": "Ritira prima tutti i 24 regali",
+        "bonus_claimed": "Regalo principale ritirato!"
+    },
+    "reward_reason": "Calendario dell'Avvento - giorno %s",
+    "log_title": "Calendario dell'Avvento",
+    "log_claimed": "%s (%s) ha ritirato il regalo del giorno %s",
+    "log_progress": "%s (%s) - compito del giorno %s: %s/%s",
+    "bonus_reason": "Calendario dell'Avvento - regalo principale",
+    "log_catchup": "%s (%s) ha recuperato il regalo del giorno %s",
+    "log_bonus": "%s (%s) ha ritirato il regalo principale",
+    "tasks": {
+        "eat_burgers": "Mangia 10 hamburger"
+    }
+}

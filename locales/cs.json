@@ -1,0 +1,40 @@
+{
+    "ui": {
+        "advent": "ADVENTNÍ",
+        "calendar": "KALENDÁŘ",
+        "day": "Den",
+        "dayUppercase": "DEN",
+        "today": "dnes",
+        "claimed": "VYZVEDNUTO",
+        "clickGift": "Klikni na dárek a vyzvedni si ho",
+        "back": "Zpět",
+        "missed": "ZMEŠKANÝ DÁREK",
+        "catchUp": "Dohnat za",
+        "claim": "Vyzvednout",
+        "nextGift": "další za",
+        "bonus": "Hlavní dárek",
+        "bonusHint": "Vyzvedni všech 24 dárků"
+    },
+    "notify": {
+        "inactive": "Adventní kalendář je dostupný jen v prosinci",
+        "gift_missing": "Tento den není žádný dárek",
+        "wrong_day": "Dárek za tento den si nemůžeš vyzvednout",
+        "not_enough": "Nesplnil jsi dost úkolů, abys mohl dárek vyzvednout",
+        "already_claimed": "Tento dárek už je vyzvednutý",
+        "claimed": "Vyzvednut dárek za den %s",
+        "no_space": "Nemáš v inventáři místo na dárek",
+        "not_enough_money": "Nemáš dost peněz, abys tento den dohnal",
+        "bonus_locked": "Nejdřív vyzvedni všech 24 dárků",
+        "bonus_claimed": "Hlavní dárek vyzvednut!"
+    },
+    "reward_reason": "Adventní kalendář - den %s",
+    "log_title": "Adventní kalendář",
+    "log_claimed": "%s (%s) vyzvedl dárek za den %s",
+    "log_progress": "%s (%s) - úkol dne %s: %s/%s",
+    "bonus_reason": "Adventní kalendář - hlavní dárek",
+    "log_catchup": "%s (%s) dohnal dárek za den %s",
+    "log_bonus": "%s (%s) vyzvedl hlavní dárek",
+    "tasks": {
+        "eat_burgers": "Sněz 10 burgerů"
+    }
+}

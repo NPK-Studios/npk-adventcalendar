@@ -1,0 +1,40 @@
+{
+    "ui": {
+        "advent": "ADVENTS",
+        "calendar": "KALENDER",
+        "day": "Dag",
+        "dayUppercase": "DAG",
+        "today": "idag",
+        "claimed": "HÄMTAD",
+        "clickGift": "Klicka på presenten för att hämta den",
+        "back": "Tillbaka",
+        "missed": "MISSAD PRESENT",
+        "catchUp": "Ta igen för",
+        "claim": "Hämta",
+        "nextGift": "nästa om",
+        "bonus": "Huvudpresent",
+        "bonusHint": "Hämta alla 24 presenter"
+    },
+    "notify": {
+        "inactive": "Adventskalendern är bara tillgänglig i december",
+        "gift_missing": "Det finns ingen present den här dagen",
+        "wrong_day": "Du kan inte hämta presenten för den här dagen",
+        "not_enough": "Du har inte klarat tillräckligt många uppdrag för att hämta presenten",
+        "already_claimed": "Den här presenten har redan hämtats",
+        "claimed": "Hämtade presenten för dag %s",
+        "no_space": "Du har inte plats i inventariet för presenten",
+        "not_enough_money": "Du har inte tillräckligt med pengar för att ta igen den här dagen",
+        "bonus_locked": "Hämta alla 24 presenter först",
+        "bonus_claimed": "Huvudpresenten hämtad!"
+    },
+    "reward_reason": "Adventskalender - dag %s",
+    "log_title": "Adventskalender",
+    "log_claimed": "%s (%s) hämtade presenten för dag %s",
+    "log_progress": "%s (%s) - uppdrag dag %s: %s/%s",
+    "bonus_reason": "Adventskalender - huvudpresent",
+    "log_catchup": "%s (%s) tog igen presenten för dag %s",
+    "log_bonus": "%s (%s) hämtade huvudpresenten",
+    "tasks": {
+        "eat_burgers": "Ät 10 hamburgare"
+    }
+}

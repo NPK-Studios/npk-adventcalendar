@@ -1,0 +1,40 @@
+{
+    "ui": {
+        "advent": "ADVENTS",
+        "calendar": "KALENDER",
+        "day": "Dag",
+        "dayUppercase": "DAG",
+        "today": "vandaag",
+        "claimed": "OPGEHAALD",
+        "clickGift": "Klik op het cadeau om het op te halen",
+        "back": "Terug",
+        "missed": "GEMIST CADEAU",
+        "catchUp": "Inhalen voor",
+        "claim": "Ophalen",
+        "nextGift": "volgende over",
+        "bonus": "Hoofdcadeau",
+        "bonusHint": "Haal alle 24 cadeaus op"
+    },
+    "notify": {
+        "inactive": "De adventskalender is alleen in december beschikbaar",
+        "gift_missing": "Er is geen cadeau op deze dag",
+        "wrong_day": "Je kunt het cadeau van deze dag niet ophalen",
+        "not_enough": "Je hebt niet genoeg taken voltooid om het cadeau op te halen",
+        "already_claimed": "Dit cadeau is al opgehaald",
+        "claimed": "Cadeau van dag %s opgehaald",
+        "no_space": "Je hebt geen ruimte in je inventaris voor het cadeau",
+        "not_enough_money": "Je hebt niet genoeg geld om deze dag in te halen",
+        "bonus_locked": "Haal eerst alle 24 cadeaus op",
+        "bonus_claimed": "Hoofdcadeau opgehaald!"
+    },
+    "reward_reason": "Adventskalender - dag %s",
+    "log_title": "Adventskalender",
+    "log_claimed": "%s (%s) heeft het cadeau van dag %s opgehaald",
+    "log_progress": "%s (%s) - taak van dag %s: %s/%s",
+    "bonus_reason": "Adventskalender - hoofdcadeau",
+    "log_catchup": "%s (%s) heeft het cadeau van dag %s ingehaald",
+    "log_bonus": "%s (%s) heeft het hoofdcadeau opgehaald",
+    "tasks": {
+        "eat_burgers": "Eet 10 burgers"
+    }
+}

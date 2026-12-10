@@ -1,0 +1,40 @@
+{
+    "ui": {
+        "advent": "CALENDRIER",
+        "calendar": "DE L'AVENT",
+        "day": "Jour",
+        "dayUppercase": "JOUR",
+        "today": "aujourd'hui",
+        "claimed": "RÉCUPÉRÉ",
+        "clickGift": "Clique sur le cadeau pour le récupérer",
+        "back": "Retour",
+        "missed": "CADEAU MANQUÉ",
+        "catchUp": "Rattraper pour",
+        "claim": "Récupérer",
+        "nextGift": "prochain dans",
+        "bonus": "Grand cadeau",
+        "bonusHint": "Récupère les 24 cadeaux"
+    },
+    "notify": {
+        "inactive": "Le calendrier de l'Avent n'est disponible qu'en décembre",
+        "gift_missing": "Il n'y a pas de cadeau ce jour-là",
+        "wrong_day": "Tu ne peux pas récupérer le cadeau de ce jour",
+        "not_enough": "Tu n'as pas terminé assez de tâches pour récupérer le cadeau",
+        "already_claimed": "Ce cadeau a déjà été récupéré",
+        "claimed": "Cadeau du jour %s récupéré",
+        "no_space": "Tu n'as pas de place dans ton inventaire pour le cadeau",
+        "not_enough_money": "Tu n'as pas assez d'argent pour rattraper ce jour",
+        "bonus_locked": "Récupère d'abord les 24 cadeaux",
+        "bonus_claimed": "Grand cadeau récupéré !"
+    },
+    "reward_reason": "Calendrier de l'Avent - jour %s",
+    "log_title": "Calendrier de l'Avent",
+    "log_claimed": "%s (%s) a récupéré le cadeau du jour %s",
+    "log_progress": "%s (%s) - tâche du jour %s : %s/%s",
+    "bonus_reason": "Calendrier de l'Avent - grand cadeau",
+    "log_catchup": "%s (%s) a rattrapé le cadeau du jour %s",
+    "log_bonus": "%s (%s) a récupéré le grand cadeau",
+    "tasks": {
+        "eat_burgers": "Mange 10 burgers"
+    }
+}

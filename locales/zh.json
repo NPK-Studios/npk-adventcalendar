@@ -1,0 +1,40 @@
+{
+    "ui": {
+        "advent": "降临节",
+        "calendar": "日历",
+        "day": "Day",
+        "dayUppercase": "DAY",
+        "today": "今天",
+        "claimed": "已领取",
+        "clickGift": "点击礼物即可领取",
+        "back": "返回",
+        "missed": "错过的礼物",
+        "catchUp": "补领费用",
+        "claim": "领取",
+        "nextGift": "下一个还有",
+        "bonus": "终极大礼",
+        "bonusHint": "领取全部 24 个礼物"
+    },
+    "notify": {
+        "inactive": "降临节日历仅在十二月开放",
+        "gift_missing": "这一天没有礼物",
+        "wrong_day": "你无法领取这一天的礼物",
+        "not_enough": "你完成的任务不足，无法领取礼物",
+        "already_claimed": "这个礼物已经领取过了",
+        "claimed": "已领取第 %s 天的礼物",
+        "no_space": "你的背包没有空间放下礼物",
+        "not_enough_money": "你的钱不够补领这一天",
+        "bonus_locked": "请先领取全部 24 个礼物",
+        "bonus_claimed": "已领取终极大礼！"
+    },
+    "reward_reason": "降临节日历 - 第 %s 天",
+    "log_title": "降临节日历",
+    "log_claimed": "%s (%s) 领取了第 %s 天的礼物",
+    "log_progress": "%s (%s) - 第 %s 天任务: %s/%s",
+    "bonus_reason": "降临节日历 - 终极大礼",
+    "log_catchup": "%s (%s) 补领了第 %s 天的礼物",
+    "log_bonus": "%s (%s) 领取了终极大礼",
+    "tasks": {
+        "eat_burgers": "吃掉 10 个汉堡"
+    }
+}

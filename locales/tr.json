@@ -1,0 +1,40 @@
+{
+    "ui": {
+        "advent": "ADVENT",
+        "calendar": "TAKVİMİ",
+        "day": "Gün",
+        "dayUppercase": "GÜN",
+        "today": "bugün",
+        "claimed": "ALINDI",
+        "clickGift": "Almak için hediyeye tıkla",
+        "back": "Geri",
+        "missed": "KAÇIRILAN HEDİYE",
+        "catchUp": "Telafi ücreti",
+        "claim": "Al",
+        "nextGift": "sonraki",
+        "bonus": "Büyük hediye",
+        "bonusHint": "24 hediyenin hepsini al"
+    },
+    "notify": {
+        "inactive": "Advent takvimi yalnızca aralık ayında kullanılabilir",
+        "gift_missing": "Bu günde hediye yok",
+        "wrong_day": "Bu günün hediyesini alamazsın",
+        "not_enough": "Hediyeyi almak için yeterli görevi tamamlamadın",
+        "already_claimed": "Bu hediye zaten alındı",
+        "claimed": "%s. günün hediyesi alındı",
+        "no_space": "Envanterinde hediye için yer yok",
+        "not_enough_money": "Bu günü telafi etmek için yeterli paran yok",
+        "bonus_locked": "Önce 24 hediyenin hepsini al",
+        "bonus_claimed": "Büyük hediye alındı!"
+    },
+    "reward_reason": "Advent takvimi - %s. gün",
+    "log_title": "Advent takvimi",
+    "log_claimed": "%s (%s) %s. günün hediyesini aldı",
+    "log_progress": "%s (%s) - %s. gün görevi: %s/%s",
+    "bonus_reason": "Advent takvimi - büyük hediye",
+    "log_catchup": "%s (%s) %s. günün hediyesini telafi etti",
+    "log_bonus": "%s (%s) büyük hediyeyi aldı",
+    "tasks": {
+        "eat_burgers": "10 burger ye"
+    }
+}

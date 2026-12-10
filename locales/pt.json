@@ -1,0 +1,40 @@
+{
+    "ui": {
+        "advent": "CALENDÁRIO",
+        "calendar": "DO ADVENTO",
+        "day": "Dia",
+        "dayUppercase": "DIA",
+        "today": "hoje",
+        "claimed": "RESGATADO",
+        "clickGift": "Clique no presente para resgatá-lo",
+        "back": "Voltar",
+        "missed": "PRESENTE PERDIDO",
+        "catchUp": "Recuperar por",
+        "claim": "Resgatar",
+        "nextGift": "próximo em",
+        "bonus": "Grande presente",
+        "bonusHint": "Resgate todos os 24 presentes"
+    },
+    "notify": {
+        "inactive": "O calendário do Advento só está disponível em dezembro",
+        "gift_missing": "Não há presente neste dia",
+        "wrong_day": "Você não pode resgatar o presente deste dia",
+        "not_enough": "Você não concluiu tarefas suficientes para resgatar o presente",
+        "already_claimed": "Este presente já foi resgatado",
+        "claimed": "Presente do dia %s resgatado",
+        "no_space": "Você não tem espaço no inventário para o presente",
+        "not_enough_money": "Você não tem dinheiro suficiente para recuperar este dia",
+        "bonus_locked": "Resgate primeiro todos os 24 presentes",
+        "bonus_claimed": "Grande presente resgatado!"
+    },
+    "reward_reason": "Calendário do Advento - dia %s",
+    "log_title": "Calendário do Advento",
+    "log_claimed": "%s (%s) resgatou o presente do dia %s",
+    "log_progress": "%s (%s) - tarefa do dia %s: %s/%s",
+    "bonus_reason": "Calendário do Advento - grande presente",
+    "log_catchup": "%s (%s) recuperou o presente do dia %s",
+    "log_bonus": "%s (%s) resgatou o grande presente",
+    "tasks": {
+        "eat_burgers": "Coma 10 hambúrgueres"
+    }
+}

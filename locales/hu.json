@@ -1,0 +1,40 @@
+{
+    "ui": {
+        "advent": "ADVENTI",
+        "calendar": "NAPTÁR",
+        "day": "Nap",
+        "dayUppercase": "NAP",
+        "today": "ma",
+        "claimed": "ÁTVÉVE",
+        "clickGift": "Kattints az ajándékra az átvételhez",
+        "back": "Vissza",
+        "missed": "ELMULASZTOTT AJÁNDÉK",
+        "catchUp": "Pótlás:",
+        "claim": "Átvétel",
+        "nextGift": "következő:",
+        "bonus": "Fődíj",
+        "bonusHint": "Vedd át mind a 24 ajándékot"
+    },
+    "notify": {
+        "inactive": "Az adventi naptár csak decemberben érhető el",
+        "gift_missing": "Ezen a napon nincs ajándék",
+        "wrong_day": "Ennek a napnak az ajándékát nem veheted át",
+        "not_enough": "Nem teljesítettél elég feladatot az ajándék átvételéhez",
+        "already_claimed": "Ezt az ajándékot már átvetted",
+        "claimed": "Átvetted a(z) %s. nap ajándékát",
+        "no_space": "Nincs helyed az ajándéknak a táskádban",
+        "not_enough_money": "Nincs elég pénzed a nap pótlásához",
+        "bonus_locked": "Előbb vedd át mind a 24 ajándékot",
+        "bonus_claimed": "Átvetted a fődíjat!"
+    },
+    "reward_reason": "Adventi naptár - %s. nap",
+    "log_title": "Adventi naptár",
+    "log_claimed": "%s (%s) átvette a(z) %s. nap ajándékát",
+    "log_progress": "%s (%s) - %s. napi feladat: %s/%s",
+    "bonus_reason": "Adventi naptár - fődíj",
+    "log_catchup": "%s (%s) pótolta a(z) %s. nap ajándékát",
+    "log_bonus": "%s (%s) átvette a fődíjat",
+    "tasks": {
+        "eat_burgers": "Egyél meg 10 hamburgert"
+    }
+}

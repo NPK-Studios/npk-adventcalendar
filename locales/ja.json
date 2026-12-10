@@ -1,0 +1,40 @@
+{
+    "ui": {
+        "advent": "アドベント",
+        "calendar": "カレンダー",
+        "day": "Day",
+        "dayUppercase": "DAY",
+        "today": "今日",
+        "claimed": "受取済み",
+        "clickGift": "プレゼントをクリックして受け取る",
+        "back": "戻る",
+        "missed": "受け取り忘れ",
+        "catchUp": "取り戻す:",
+        "claim": "受け取る",
+        "nextGift": "次まで",
+        "bonus": "グランドプレゼント",
+        "bonusHint": "24個すべてのプレゼントを受け取る"
+    },
+    "notify": {
+        "inactive": "アドベントカレンダーは12月のみ利用できます",
+        "gift_missing": "この日にプレゼントはありません",
+        "wrong_day": "この日のプレゼントは受け取れません",
+        "not_enough": "プレゼントを受け取るのに必要なタスクが完了していません",
+        "already_claimed": "このプレゼントはすでに受け取っています",
+        "claimed": "%s日目のプレゼントを受け取りました",
+        "no_space": "インベントリにプレゼントを入れる空きがありません",
+        "not_enough_money": "この日を取り戻すためのお金が足りません",
+        "bonus_locked": "先に24個すべてのプレゼントを受け取ってください",
+        "bonus_claimed": "グランドプレゼントを受け取りました！"
+    },
+    "reward_reason": "アドベントカレンダー - %s日目",
+    "log_title": "アドベントカレンダー",
+    "log_claimed": "%s (%s) が%s日目のプレゼントを受け取りました",
+    "log_progress": "%s (%s) - %s日目のタスク: %s/%s",
+    "bonus_reason": "アドベントカレンダー - グランドプレゼント",
+    "log_catchup": "%s (%s) が%s日目のプレゼントを取り戻しました",
+    "log_bonus": "%s (%s) がグランドプレゼントを受け取りました",
+    "tasks": {
+        "eat_burgers": "ハンバーガーを10個食べる"
+    }
+}
